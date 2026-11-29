@@ -1338,6 +1338,24 @@
         ],
         "createdAt": "2026-11-29T16:21:39.994Z",
         "reason": "Kampanya görseli; Playfair/Oswald"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/saha/post1.html"
+        ],
+        "createdAt": "2026-11-29T16:26:45.971Z",
+        "reason": "Kampanya görseli; Playfair/Oswald"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/saha/post2.html"
+        ],
+        "createdAt": "2026-11-29T16:26:45.990Z",
+        "reason": "Kampanya görseli; Playfair/Oswald"
       }
     ]
   },
