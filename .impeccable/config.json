@@ -1356,6 +1356,15 @@
         ],
         "createdAt": "2026-11-29T16:26:45.990Z",
         "reason": "Kampanya görseli; Playfair/Oswald"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/hakimiyet/story.html"
+        ],
+        "createdAt": "2026-11-30T08:41:30.091Z",
+        "reason": "Tarihte bugün story; Playfair"
       }
     ]
   },
