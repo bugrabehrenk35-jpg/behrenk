@@ -1,0 +1,56 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><style>
+@font-face{font-family:UB;src:url(../../../fontlar-gecici/X-Unbounded900-latin.woff2)}
+@font-face{font-family:BG;src:url(../../../fontlar-gecici/X-BricolageGrotesque800-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-024F}
+@font-face{font-family:BG;src:url(../../../fontlar-gecici/X-BricolageGrotesque800-latin.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:O5;src:url(../../../fontlar-gecici/Oswald-500.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#C8141C}
+#st{position:absolute;inset:0}
+.bg{position:absolute;inset:-40px;background:radial-gradient(80% 60% at 70% 25%,#F2323A 0,#D5161E 50%,#8A0B11 100%)}
+.grid{position:absolute;inset:-40px;background-image:linear-gradient(rgba(255,240,230,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,240,230,.06) 1px,transparent 1px);background-size:90px 90px}
+.ht{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(20,6,8,.45) 2px,transparent 2.6px);background-size:16px 16px;-webkit-mask-image:radial-gradient(60% 40% at 90% 90%,#000 0,transparent 100%)}
+.row{position:absolute;left:0;right:0;top:250px;height:320px;font:900 300px/1 UB;white-space:nowrap}
+.g{position:absolute;top:0}
+.g .s{position:absolute;left:14px;top:14px;color:#16080A}
+.g .f{position:relative;color:#FFF4E8}
+#g3{left:120px}#gt{left:418px}#g0{left:690px}
+#gt .f{color:#16080A}#gt .s{color:transparent}
+#g0 .f{color:transparent;-webkit-text-stroke:9px #FFF4E8}#g0 .s{color:transparent;-webkit-text-stroke:9px #16080A}
+.p{position:absolute;left:-250px;bottom:0;height:1480px;filter:drop-shadow(20px 0 0 rgba(22,8,10,.55))}
+.stk{position:absolute;right:150px;top:1180px;background:#FFF4E8;color:#16080A;padding:24px 44px 28px;border-radius:24px;font:800 104px/1 BG;box-shadow:10px 12px 0 #16080A}
+.stk:before{content:"";position:absolute;left:50%;top:-22px;width:140px;height:42px;margin-left:-70px;background:rgba(255,244,232,.55);transform:rotate(4deg)}
+.gr{position:absolute;inset:0;background:url(gren.png);mix-blend-mode:overlay;opacity:.45;pointer-events:none}
+#end{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 45%,#E81C25 0,#B10F17 70%,#7E0A10 100%);opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#end .r{font:900 180px/1 UB;color:#FFF4E8;white-space:nowrap;margin-bottom:110px}
+#end .r b{color:#16080A;font-weight:900;margin:0 26px}#end .r i{font-style:normal;color:transparent;-webkit-text-stroke:7px #FFF4E8}
+#end .im{display:flex;align-items:center;gap:30px}
+#end .im .l{height:150px}#end .im .ay{width:2px;height:150px;background:rgba(255,255,255,.4)}
+#end .im .d{display:flex;flex-direction:column;align-items:center}#end .im .d img{height:160px}#end .im .d span{margin-top:10px;font:22px/1 O5;letter-spacing:.15em;color:#f1e6e6}
+</style><body><div id="st">
+<div class="bg"></div><div class="grid"></div><div class="ht"></div>
+<div class="row"><div class="g" id="g3"><span class="s" id="n3s">0</span><span class="f" id="n3">0</span></div><div class="g" id="gt"><span class="s">&gt;</span><span class="f">&gt;</span></div><div class="g" id="g0"><span class="s">0</span><span class="f">0</span></div></div>
+<img class="p" id="p" src="imamoglu-duo.png">
+<div class="stk" id="stk">Hesap basit.</div>
+</div>
+<div class="gr"></div>
+<div id="end"><div class="r">3<b>&gt;</b><i>0</i></div><div class="im"><img class="l" src="logo.png"><span class="ay"></span><div class="d"><img src="imza.png"><span>DİDİM GENÇLİK KOLLARI BAŞKANI</span></div></div></div>
+<script>
+const cl=(x)=>Math.min(1,Math.max(0,x)), ez=(x)=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const back=(x)=>{x=cl(x);const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const Q=(i)=>document.getElementById(i);
+window.setT=function(t){
+  let a=(t-0.25)/0.45; Q('g0').style.opacity=cl(a); Q('g0').style.transform='scale('+(0.6+0.4*back(a))+')';
+  let v=t<0.95?'0':t<1.55?'1':t<2.15?'2':'3';
+  Q('n3').textContent=v; Q('n3s').textContent=v;
+  let a3=(t-0.55)/0.3; Q('g3').style.opacity=cl(a3);
+  let hit=[0.95,1.55,2.15].filter(h=>t>=h).pop(); let ps=1;
+  if(hit!==undefined){let k=(t-hit)/0.25; ps=1+0.28*(1-ez(k));}
+  Q('g3').style.transform='scale('+(t<0.95?0.8+0.2*ez(a3):ps)+')';
+  let ag=(t-2.6)/0.25; Q('gt').style.opacity=cl(ag*2); Q('gt').style.transform='translateX('+(-160*(1-ez(ag)))+'px) scale('+(1+0.3*(1-ez(ag)))+')';
+  let sx=0,sy=0; for(const h of [0.95,1.55,2.15,2.6]){ if(t>=h&&t<h+0.3){const k=1-(t-h)/0.3; sx+=Math.sin(t*120)*14*k; sy+=Math.cos(t*97)*10*k;} }
+  Q('st').style.transform='translate('+sx+'px,'+sy+'px)';
+  let ap=(t-3.15)/0.75; Q('p').style.opacity=cl(ap*1.5); Q('p').style.transform='translateY('+(520*(1-ez(ap)))+'px)';
+  let as=(t-4.35)/0.4; Q('stk').style.opacity=cl(as*3); Q('stk').style.transform='rotate('+(-6+14*(1-ez(as)))+'deg) scale('+back(as)+')';
+  let ae=(t-7.6)/0.45; Q('end').style.opacity=cl(ae); Q('end').querySelector('.r').style.transform='scale('+(0.9+0.1*ez(ae))+')';
+};
+setT(0);
+</script></body></html>
