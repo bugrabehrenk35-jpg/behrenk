@@ -36,6 +36,17 @@ Kurallar:
 - Logonun rengi, oranı ve şekli değiştirilmez. Sadece bu beş resmi varyant kullanılır.
 - Gençlik kolları logosu ve rozeti de aynı kurala tabi: değiştirilmesi, bozulması ya da yerine başka simge yapılması yasak (Gençlik Kolları Yönetmeliği md. 28). Yeni Gençlik logosunun sadece resmi renk varyantlarını kullanacağız.
 
+### Buğra Behrenk imzası (standart)
+
+`kimlik/imza/` klasöründe. "Buğra" el yazısı "BEHRENK" ile aynı genişliğe yayılmış, dengeli sürüm. Bundan sonraki bütün görsellerde bu kullanılır.
+
+| Dosya | Ne zaman |
+|---|---|
+| `bugra-imza-beyaz.png` | Koyu, kırmızı ya da fotoğraflı zemin |
+| `bugra-imza-koyu.png` | Açık zemin |
+
+İmzanın altına unvan ayrıca yazılır: "DİDİM GENÇLİK KOLLARI BAŞKANI". Yanında Yeni Gençlik Didim logosu, arada ince dikey çizgi. İmza fonsuz, doğrudan zeminin üstünde durur.
+
 ## 2. Partinin dili ve değerleri
 
 **Kimlik:** "Türkiye'nin demokrasi ittifakını kuran ve temsil eden çağdaş sosyal demokrat bir parti" (Tüzük md. 2).
