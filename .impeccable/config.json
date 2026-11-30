@@ -1383,6 +1383,15 @@
         ],
         "createdAt": "2026-11-30T22:42:13.384Z",
         "reason": "Afiş; Unbounded/Bricolage"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/uc-sifir/afis2.html"
+        ],
+        "createdAt": "2026-11-30T22:47:47.131Z",
+        "reason": "Afiş; Unbounded/Bricolage/JetBrains"
       }
     ]
   },
