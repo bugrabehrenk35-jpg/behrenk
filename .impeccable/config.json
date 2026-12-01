@@ -1464,6 +1464,24 @@
         ],
         "createdAt": "2026-12-01T19:53:46.875Z",
         "reason": "Reels; Playfair/Oswald"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/secim/video2/reels.html"
+        ],
+        "createdAt": "2026-12-01T20:01:51.513Z",
+        "reason": "Kampanya videosu; Oswald/Playfair"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/secim/video2/post.html"
+        ],
+        "createdAt": "2026-12-01T20:01:51.527Z",
+        "reason": "Kampanya videosu; Oswald/Playfair"
       }
     ]
   },
