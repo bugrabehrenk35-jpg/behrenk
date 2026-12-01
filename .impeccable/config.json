@@ -1446,6 +1446,15 @@
         ],
         "createdAt": "2026-12-01T19:01:30.301Z",
         "reason": "Kampanya görseli; Playfair/Oswald"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/secim/reels/sahne.html"
+        ],
+        "createdAt": "2026-12-01T19:10:41.137Z",
+        "reason": "Reels; Playfair/Oswald"
       }
     ]
   },
