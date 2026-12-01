@@ -1428,6 +1428,24 @@
         ],
         "createdAt": "2026-12-01T07:03:20.342Z",
         "reason": "Story; Big Shoulders/Archivo"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/secim/post.html"
+        ],
+        "createdAt": "2026-12-01T19:01:30.286Z",
+        "reason": "Kampanya görseli; Playfair/Oswald"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/secim/story.html"
+        ],
+        "createdAt": "2026-12-01T19:01:30.301Z",
+        "reason": "Kampanya görseli; Playfair/Oswald"
       }
     ]
   },
