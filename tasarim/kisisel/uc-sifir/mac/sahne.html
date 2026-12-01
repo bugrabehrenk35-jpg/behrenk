@@ -55,14 +55,22 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E1013
 #end .im{display:flex;align-items:center;gap:30px}
 #end .im .l{height:150px}#end .im .ay{width:2px;height:150px;background:rgba(255,255,255,.4)}
 #end .im .dd{display:flex;flex-direction:column;align-items:center}#end .im .dd img{height:160px}#end .im .dd span{margin-top:10px;font:22px/1 O5;letter-spacing:.15em;color:#f1e6e6}
+.bd{display:inline-flex;align-items:center;gap:12px}
+#dot{display:block;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 12px #fff}
+.bd.ms #dot{display:none}
+#ko{position:absolute;left:390px;width:300px;top:655px;height:56px;border-radius:28px;background:#2a2e35;font:26px M7;display:flex;align-items:center;justify-content:center;gap:12px;color:#d6dae0}
+#ko .wh{width:22px;height:22px;border-radius:50%;border:4px solid #d6dae0;box-sizing:border-box}
+#gs{position:absolute;left:0;right:0;top:560px;height:80px;background:linear-gradient(90deg,#EC1E27,#b80f17);display:flex;align-items:center;gap:22px;padding-left:40px;font:30px M7;z-index:6;transform:translateX(-110%)}
+#gs b{font:40px MX;letter-spacing:.04em}
+#gs .b{width:30px;height:30px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 10px #b80f17}
 </style><body><div id="app">
 <div class="hd"></div>
 <div class="top"><span>‹</span><b>DİPLOMA<span>LİGİ</span></b><span>⤴</span></div>
 <div class="tm" id="t1"><img src="avatar.png"><div class="n">İMAMOĞLU</div><div class="s">Akçaabat · 1970</div></div>
-<div class="mid"><span class="bd live" id="bd">CANLI</span><div class="sc"><span id="s1">0</span> - <span>0</span></div><div class="iy" id="iy">Diploma Ligi · 3. Hafta</div></div>
+<div class="mid"><span class="bd live" id="bd"><i id="dot"></i><span id="bdt">CANLI</span></span><div class="sc"><span id="s1">0</span> - <span>0</span></div><div class="iy" id="iy">Diploma Ligi · Final</div></div>
 <div class="tm" id="t2"><div class="q">?</div><div class="n">?</div><div class="s">Bilinmiyor</div></div>
 <div class="tabs"><span class="a">Detay</span><span>Kadro</span><span>Karne</span><span>İstatistik</span><span>Belgeler</span></div>
-<div class="line"></div>
+<div class="line"></div><div id="ko"><i class="wh"></i>Başlama Düdüğü</div><div id="gs"><span class="b"></span><b>GOL!</b><span id="gst">İMAMOĞLU · 1 - 0</span></div>
 <div class="row" id="r0" style="top:730px"><div class="th" style="background-image:url(d1.jpg)"><span class="pl"></span></div><div class="tx"><div class="s">(1 - 0)</div><div class="u">İstanbul Üniversitesi</div><div class="d">Lisans · İşletme Fakültesi</div></div><div class="yr"><i class="ball"></i>1995</div></div>
 <div class="row" id="r1" style="top:970px"><div class="th" style="background-image:url(yok.jpg)"><span class="pl"></span></div><div class="tx"><div class="s">(2 - 0)</div><div class="u">İstanbul Üniversitesi</div><div class="d">Yüksek Lisans · İnsan Kaynakları</div></div><div class="yr"><i class="ball"></i>2017</div></div>
 <div class="row" id="r2" style="top:1210px"><div class="th" style="background-image:url(d2.jpg)"><span class="pl"></span></div><div class="tx"><div class="s">(3 - 0)</div><div class="u">Vrije Universiteit Brussel</div><div class="d">Lisans · İşletme Ekonomisi</div></div><div class="yr"><i class="ball"></i>2026</div></div>
@@ -83,12 +91,12 @@ const G=[{t:1.4,img:'d1.jpg',u:'İstanbul Üniversitesi · 1995',d:'İşletme Fa
  {t:8.6,img:'d2.jpg',u:'Vrije Universiteit Brussel · 2026',d:'Business Economics · Lisans Diploması'}];
 const TH=[[30+26+125,730+100],[30+26+125,970+100],[30+26+125,1210+100]];
 window.setT=function(t){
-  Q('app').style.opacity=ez(t/0.6);
+  Q('app').style.opacity=1;Q('dot').style.opacity=t>=12.4?0:(0.35+0.65*(0.5+0.5*Math.cos(t*6.3)));
   let score=0;
   G.forEach((g,i)=>{const r=Q('r'+i);const a=(t-g.t)/0.4;r.style.opacity=cl(a*1.5);r.style.transform='translateX('+(-80*(1-ez(a)))+'px)';
-    if(t>=g.t+1.05) score=i+1;});
+    if(t>=g.t+3.3) score=i+1;});
   Q('s1').textContent=score;
-  let sp=1;G.forEach((g,i)=>{const k=(t-(g.t+1.05))/0.5;if(k>=0&&k<1)sp=1+0.5*(1-ez(k));});
+  let sp=1;G.forEach((g,i)=>{const k=(t-(g.t+3.3))/0.6;if(k>=0&&k<1)sp=1+0.5*(1-ez(k));});
   Q('s1').style.transform='scale('+sp+')';Q('s1').style.color=sp>1.05?'#EC1E27':'#fff';
   // tap
   let tp=null;G.forEach((g,i)=>{const k=(t-(g.t+0.65))/0.45;if(k>=0&&k<1)tp=[i,k];});
@@ -104,10 +112,11 @@ window.setT=function(t){
     Q('cap').firstChild.style.transform='scale('+(0.6+0.4*back((t-s-0.25)/0.35))+')';
     Q('fl').style.opacity=t>=s&&t<s+0.18?0.5*(1-(t-s)/0.18):0;
   }else{Q('card').style.opacity=0;Q('ov').style.opacity=0;Q('cap').style.opacity=0;Q('fl').style.opacity=0;}
+  let gsx=-110;G.forEach((g,i)=>{const s=g.t+3.3,e=s+(i==2?0.55:0.95);if(t>=s&&t<e+0.3){const a=ez((t-s)/0.3)*(1-ez((t-e)/0.3));gsx=-110*(1-a);Q('gst').textContent='İMAMOĞLU · '+(i+1)+' - 0';}});Q('gs').style.transform='translateX('+gsx+'%)';
   // MS
   const m=(t-12.4)/0.4;Q('ms').style.opacity=cl(m*2);Q('ms').style.transform='scale('+(m>0?back(m):0.6)+')';
-  Q('bd').textContent=t>=12.4?'MS':'CANLI';Q('bd').className='bd '+(t>=12.4?'ms':'live');
-  Q('iy').textContent=t>=12.4?'Diploma Ligi · Maç Sonu':'Diploma Ligi · 3. Hafta';
+  Q('bdt').textContent=t>=12.4?'MS':'CANLI';Q('bd').className='bd '+(t>=12.4?'ms':'live');
+  Q('iy').textContent=t>=12.4?'Diploma Ligi · Maç Sonu':'Diploma Ligi · Final';
   Q('end').style.opacity=cl((t-14.2)/0.45);Q('end').firstChild.style.transform='scale('+(0.85+0.15*ez((t-14.2)/0.6))+')';
 };
 setT(0);
