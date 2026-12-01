@@ -1455,6 +1455,15 @@
         ],
         "createdAt": "2026-12-01T19:10:41.137Z",
         "reason": "Reels; Playfair/Oswald"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/sukru-caglar/secim/reels/sahne-post.html"
+        ],
+        "createdAt": "2026-12-01T19:53:46.875Z",
+        "reason": "Reels; Playfair/Oswald"
       }
     ]
   },

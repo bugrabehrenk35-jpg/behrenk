@@ -1,0 +1,57 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><style>
+@font-face{font-family:Ox;font-weight:700;src:url(oxygen-latin-ext-700-normal.woff2);unicode-range:U+0100-0130,U+0132-024F}
+@font-face{font-family:Ox;font-weight:700;src:url(oxygen-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:PF;src:url(../../../../fontlar-gecici/PlayfairDisplay-600.ttf)}
+@font-face{font-family:PFi;src:url(../../../../fontlar-gecici/PlayfairDisplay-500i.ttf)}
+@font-face{font-family:O7;src:url(../../../../fontlar-gecici/Oswald-700.ttf)}
+:root{--au:#E2BE62}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#141B0B;color:#FFF8E8;font-family:Ox}
+.sc{position:absolute;inset:0;opacity:0}
+.ph{position:absolute;inset:0;background-size:cover;background-position:center}
+.dk{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,27,11,.3) 0,rgba(20,27,11,.1) 30%,rgba(20,27,11,.85) 66%,#141B0B 88%)}
+.cap{position:absolute;left:70px;right:70px;top:880px;text-align:center}
+.cap .a{font:600 86px/1.1 PF;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.cap .a i{font-family:PFi;color:var(--au)}
+.cap .b{margin-top:22px;font:700 46px/1.35 Ox;color:#FFF8E8}
+#s5 .bg{position:absolute;inset:0;background:url(koru-yumusak.jpg) center 30%/cover}
+#s5 .dk2{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,27,11,.85) 0,rgba(20,27,11,.55) 45%,rgba(20,27,11,0) 70%),linear-gradient(180deg,rgba(20,27,11,.6) 0,rgba(20,27,11,.1) 25%,rgba(20,27,11,.2) 45%,rgba(20,27,11,.85) 75%,#141B0B 86%)}
+#p{position:absolute;right:-230px;bottom:180px;height:980px}
+.ust{position:absolute;left:70px;top:70px}
+.ust .e{font:700 34px/1 Ox;letter-spacing:.24em;color:#D9E8B0}
+.ust .d{margin-top:18px;font:140px/.95 O7}
+.ust .d span{display:block;font:66px/1 O7;letter-spacing:.14em;color:var(--au);margin-top:12px}
+.msg{position:absolute;left:70px;right:70px;top:560px}
+.msg .a{font:600 80px/1.1 PF}.msg .a i{font-family:PFi;color:var(--au)}
+.msg .b{margin-top:20px;font:700 38px/1.35 Ox;color:#FFF8E8}
+.msg .c{margin-top:26px;display:inline-block;background:var(--au);color:#141B0B;padding:14px 28px 16px;border-radius:12px;font:700 40px/1 Ox}
+.imza{position:absolute;left:70px;right:70px;bottom:50px;display:flex;align-items:center;gap:24px;padding-top:26px;border-top:2px solid rgba(226,190,98,.5)}
+.imza .n{font:72px/1 O7;letter-spacing:.03em}.imza .ay{width:3px;height:76px;background:var(--au)}
+.imza .s{font:700 24px/1.35 Ox;letter-spacing:.16em;color:#e6ebd9}
+.gr{position:absolute;inset:0;background:url(gren1350.png);mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+</style><body>
+<div class="sc" id="s1"><div class="ph" id="ph1" style="background-image:url(eller2.jpg);background-position:center 55%"></div><div class="dk"></div><div class="cap"><div class="a">Toprağın dilini,<br><i>alın teri döken bilir.</i></div></div></div>
+<div class="sc" id="s2"><div class="ph" id="ph2" style="background-image:url(cuval2.jpg)"></div><div class="dk"></div><div class="cap"><div class="a">Ürün yetiştirmek<br><i>yetmez.</i></div><div class="b">Değerinde satmak gerek.</div></div></div>
+<div class="sc" id="s3"><div class="ph" id="ph3" style="background-image:url(inek2.jpg)"></div><div class="dk"></div><div class="cap"><div class="a">Zeytinciden<br><i>hayvancıya.</i></div></div></div>
+<div class="sc" id="s4"><div class="ph" id="ph4" style="background-image:url(kuzu2.jpg);background-position:30% center"></div><div class="dk"></div><div class="cap"><div class="a">Her üreticinin<br><i>yanında.</i></div></div></div>
+<div class="sc" id="s5"><div class="bg" id="bg5"></div><div class="dk2"></div><img id="p" src="sukru-gecis.png">
+<div class="ust" id="u5"><div class="e">DİDİM ZİRAAT ODASI</div><div class="d">3 ARALIK<span>PERŞEMBE</span></div></div>
+<div class="msg" id="m5"><div class="a">Emeğin sesi<br><i>sandıkta.</i></div><div class="b">Tarlan hangi mahalledeyse,<br>oyun orada.</div><div class="c" id="c5">Desteğinize güveniyorum.</div></div>
+<div class="imza" id="i5"><div class="n">ŞÜKRÜ ÇAĞLAR</div><span class="ay"></span><div class="s">DİDİM ZİRAAT ODASI<br>BAŞKAN ADAYI</div></div></div>
+<div class="gr"></div>
+<script>
+const cl=x=>Math.min(1,Math.max(0,x)),ez=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const Q=i=>document.getElementById(i);
+const S=[[0,2.6],[2.4,5.0],[4.8,7.4],[7.2,9.8]];
+window.setT=function(t){
+  S.forEach(([a,b],i)=>{const o=cl((t-a)/0.35)*(1-cl((t-b+0.2)/0.35));Q('s'+(i+1)).style.opacity=o;
+    const k=(t-a)/(b-a);Q('ph'+(i+1)).style.transform='scale('+(1.12-0.1*k)+') translateX('+((i%2?1:-1)*20*k)+'px)';
+    const c=Q('s'+(i+1)).querySelector('.cap');c.style.transform='translateY('+(40*(1-ez((t-a-0.2)/0.6)))+'px)';c.style.opacity=cl((t-a-0.2)/0.5);});
+  const a5=cl((t-9.6)/0.5);Q('s5').style.opacity=a5;
+  Q('bg5').style.transform='scale('+(1.08-0.06*cl((t-9.6)/6))+')';
+  Q('p').style.transform='translateX('+(120*(1-ez((t-9.8)/0.9)))+'px)';Q('p').style.opacity=cl((t-9.8)/0.6);
+  Q('u5').style.opacity=cl((t-10.3)/0.5);Q('u5').style.transform='translateY('+(-30*(1-ez((t-10.3)/0.6)))+'px)';
+  Q('m5').style.opacity=cl((t-11.0)/0.5);Q('m5').style.transform='translateY('+(40*(1-ez((t-11.0)/0.6)))+'px)';
+  Q('i5').style.opacity=cl((t-11.8)/0.5);Q('c5').style.opacity=cl((t-12.4)/0.4);Q('c5').style.transform='scale('+(0.85+0.15*ez((t-12.4)/0.5))+')';
+};
+setT(0);
+</script></body></html>

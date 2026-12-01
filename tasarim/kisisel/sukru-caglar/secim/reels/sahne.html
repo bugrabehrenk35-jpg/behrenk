@@ -23,6 +23,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#141B0B
 .msg{position:absolute;left:70px;right:70px;top:1060px}
 .msg .a{font:600 84px/1.1 PF}.msg .a i{font-family:PFi;color:var(--au)}
 .msg .b{margin-top:20px;font:700 42px/1.35 Ox;color:#FFF8E8}
+.msg .c{margin-top:26px;display:inline-block;background:var(--au);color:#141B0B;padding:14px 28px 16px;border-radius:12px;font:700 40px/1 Ox}
 .imza{position:absolute;left:70px;right:70px;bottom:270px;display:flex;align-items:center;gap:24px;padding-top:26px;border-top:2px solid rgba(226,190,98,.5)}
 .imza .n{font:72px/1 O7;letter-spacing:.03em}.imza .ay{width:3px;height:76px;background:var(--au)}
 .imza .s{font:700 24px/1.35 Ox;letter-spacing:.16em;color:#e6ebd9}
@@ -34,7 +35,7 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#141B0B
 <div class="sc" id="s4"><div class="ph" id="ph4" style="background-image:url(kuzu2.jpg);background-position:30% center"></div><div class="dk"></div><div class="cap"><div class="a">Her üreticinin<br><i>yanında.</i></div></div></div>
 <div class="sc" id="s5"><div class="bg" id="bg5"></div><div class="dk2"></div><img id="p" src="sukru-gecis.png">
 <div class="ust" id="u5"><div class="e">DİDİM ZİRAAT ODASI</div><div class="d">3 ARALIK<span>PERŞEMBE</span></div></div>
-<div class="msg" id="m5"><div class="a">Emeğin sesi<br><i>sandıkta.</i></div><div class="b">Tarlan hangi mahalledeyse,<br>oyun orada.</div></div>
+<div class="msg" id="m5"><div class="a">Emeğin sesi<br><i>sandıkta.</i></div><div class="b">Tarlan hangi mahalledeyse,<br>oyun orada.</div><div class="c" id="c5">Desteğinize güveniyorum.</div></div>
 <div class="imza" id="i5"><div class="n">ŞÜKRÜ ÇAĞLAR</div><span class="ay"></span><div class="s">DİDİM ZİRAAT ODASI<br>BAŞKAN ADAYI</div></div></div>
 <div class="gr"></div>
 <script>
@@ -50,7 +51,7 @@ window.setT=function(t){
   Q('p').style.transform='translateX('+(120*(1-ez((t-9.8)/0.9)))+'px)';Q('p').style.opacity=cl((t-9.8)/0.6);
   Q('u5').style.opacity=cl((t-10.3)/0.5);Q('u5').style.transform='translateY('+(-30*(1-ez((t-10.3)/0.6)))+'px)';
   Q('m5').style.opacity=cl((t-11.0)/0.5);Q('m5').style.transform='translateY('+(40*(1-ez((t-11.0)/0.6)))+'px)';
-  Q('i5').style.opacity=cl((t-11.8)/0.5);
+  Q('i5').style.opacity=cl((t-11.8)/0.5);Q('c5').style.opacity=cl((t-12.4)/0.4);Q('c5').style.transform='scale('+(0.85+0.15*ez((t-12.4)/0.5))+')';
 };
 setT(0);
 </script></body></html>
