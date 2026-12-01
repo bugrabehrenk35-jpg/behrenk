@@ -1410,6 +1410,15 @@
         ],
         "createdAt": "2026-11-30T23:27:50.920Z",
         "reason": "Reels sahnesi; maç merkezi arayüzü"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/cb-imamoglu/post.html"
+        ],
+        "createdAt": "2026-12-01T06:51:29.731Z",
+        "reason": "Afiş; Big Shoulders/Archivo"
       }
     ]
   },
