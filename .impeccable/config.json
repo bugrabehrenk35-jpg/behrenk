@@ -1500,6 +1500,15 @@
         ],
         "createdAt": "2026-12-03T07:03:07.153Z",
         "reason": "Farkındalık görseli"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/koza-tv/post.html"
+        ],
+        "createdAt": "2026-12-03T16:20:06.963Z",
+        "reason": "Sosyal medya görseli"
       }
     ]
   },
