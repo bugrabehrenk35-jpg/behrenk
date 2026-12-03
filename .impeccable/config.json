@@ -1509,6 +1509,15 @@
         ],
         "createdAt": "2026-12-03T16:20:06.963Z",
         "reason": "Sosyal medya görseli"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/koza-tv/post3.html"
+        ],
+        "createdAt": "2026-12-03T18:23:49.774Z",
+        "reason": "Sosyal medya görseli; Anton"
       }
     ]
   },
