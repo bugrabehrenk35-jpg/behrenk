@@ -1491,6 +1491,15 @@
         ],
         "createdAt": "2026-12-03T07:02:05.795Z",
         "reason": "Farkındalık görseli; Big Shoulders, Gökhan Uzman imzası"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/engelliler-gunu/post2.html"
+        ],
+        "createdAt": "2026-12-03T07:03:07.153Z",
+        "reason": "Farkındalık görseli"
       }
     ]
   },
