@@ -1482,6 +1482,15 @@
         ],
         "createdAt": "2026-12-01T20:01:51.527Z",
         "reason": "Kampanya videosu; Oswald/Playfair"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/engelliler-gunu/post.html"
+        ],
+        "createdAt": "2026-12-03T07:02:05.795Z",
+        "reason": "Farkındalık görseli; Big Shoulders, Gökhan Uzman imzası"
       }
     ]
   },
