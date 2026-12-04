@@ -1518,6 +1518,15 @@
         ],
         "createdAt": "2026-12-03T18:23:49.774Z",
         "reason": "Sosyal medya görseli; Anton"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/madenciler-gunu/post.html"
+        ],
+        "createdAt": "2026-12-04T09:31:13.296Z",
+        "reason": "Anma görseli; Anton, Gökhan Uzman imzası"
       }
     ]
   },
