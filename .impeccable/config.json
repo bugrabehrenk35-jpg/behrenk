@@ -1554,6 +1554,24 @@
         ],
         "createdAt": "2026-12-07T10:59:00.197Z",
         "reason": "Tebrik görseli; Anton"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/halk-yuruyusu/post-1.html"
+        ],
+        "createdAt": "2026-12-07T19:24:37.118Z",
+        "reason": "Sosyal medya afişi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/halk-yuruyusu/post-3.html"
+        ],
+        "createdAt": "2026-12-07T19:24:37.140Z",
+        "reason": "Sosyal medya afişi"
       }
     ]
   },

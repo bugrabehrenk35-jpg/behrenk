@@ -1,0 +1,6 @@
+.bilgi{display:flex;flex-direction:column;gap:var(--bgap)}
+.bilgi div{display:flex;align-items:center;gap:22px}
+.bilgi svg{flex:none;width:var(--ik);height:var(--ik)}
+.bilgi p{margin:0;font:700 var(--bfs)/1.15 OX}
+.bilgi p small{display:block;font:500 calc(var(--bfs)*.62)/1 OS;letter-spacing:.16em;opacity:.7;margin-bottom:6px}
+.bilgi p b{font:400 calc(var(--bfs)*1.25)/1 AN;color:var(--r);margin-left:10px;letter-spacing:.01em}
