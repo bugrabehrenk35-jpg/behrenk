@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/halk-yuruyusu/post.html"
+        ],
+        "createdAt": "2026-12-07T19:22:23.428Z",
+        "reason": "Sosyal medya afişi"
+      }
+    ]
+  }
+}
