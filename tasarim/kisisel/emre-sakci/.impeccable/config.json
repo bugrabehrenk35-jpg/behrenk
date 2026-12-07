@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/emre-sakci/post2.html"
+        ],
+        "createdAt": "2026-12-07T11:03:13.531Z",
+        "reason": "Sosyal medya görseli, kurumsal fontlar"
+      }
+    ]
+  }
+}
