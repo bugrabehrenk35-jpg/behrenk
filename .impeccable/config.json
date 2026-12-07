@@ -1545,6 +1545,15 @@
         ],
         "createdAt": "2026-12-05T09:07:53.605Z",
         "reason": "Kutlama görseli; Anton/Playfair"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/emre-sakci/post.html"
+        ],
+        "createdAt": "2026-12-07T10:59:00.197Z",
+        "reason": "Tebrik görseli; Anton"
       }
     ]
   },
