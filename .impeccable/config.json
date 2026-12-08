@@ -1572,6 +1572,24 @@
         ],
         "createdAt": "2026-12-07T19:24:37.140Z",
         "reason": "Sosyal medya afişi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/taziye-hanim-bayus/post.html"
+        ],
+        "createdAt": "2026-12-08T10:41:01.302Z",
+        "reason": "Taziye görseli"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/taziye-hanim-bayus/story.html"
+        ],
+        "createdAt": "2026-12-08T10:41:01.323Z",
+        "reason": "Taziye görseli"
       }
     ]
   },
