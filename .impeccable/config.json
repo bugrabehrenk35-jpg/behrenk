@@ -1590,6 +1590,24 @@
         ],
         "createdAt": "2026-12-08T10:41:01.323Z",
         "reason": "Taziye görseli"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/zeytinyagi-3/post.html"
+        ],
+        "createdAt": "2026-12-08T12:15:19.087Z",
+        "reason": "Ürün reklamı"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/zeytinyagi-3/story.html"
+        ],
+        "createdAt": "2026-12-08T12:15:19.104Z",
+        "reason": "Ürün reklamı"
       }
     ]
   },
