@@ -1617,6 +1617,15 @@
         ],
         "createdAt": "2026-12-09T11:36:51.613Z",
         "reason": "Sosyal medya görseli"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/genclik-bulusmasi/post.html"
+        ],
+        "createdAt": "2026-12-09T13:40:15.465Z",
+        "reason": "Parti kurumsal fontları"
       }
     ]
   },
