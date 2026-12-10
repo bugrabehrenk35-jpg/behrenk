@@ -1662,6 +1662,15 @@
         ],
         "createdAt": "2026-12-10T07:55:29.369Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/regaip-kandili/story-genclik.html"
+        ],
+        "createdAt": "2026-12-10T08:13:09.509Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
