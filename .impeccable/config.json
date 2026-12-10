@@ -1689,6 +1689,15 @@
         ],
         "createdAt": "2026-12-10T09:38:58.540Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/pervin-insan-haklari/metin.html"
+        ],
+        "createdAt": "2026-12-10T11:09:01.055Z",
+        "reason": "Parti kurumsal fontları (Oxygen, Oswald)"
       }
     ]
   },
