@@ -1734,6 +1734,15 @@
         ],
         "createdAt": "2026-12-10T14:23:46.211Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/regaip-kandili/cizim-gokhan.html"
+        ],
+        "createdAt": "2026-12-10T14:24:27.605Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
