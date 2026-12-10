@@ -1626,6 +1626,15 @@
         ],
         "createdAt": "2026-12-09T13:40:15.465Z",
         "reason": "Parti kurumsal fontları"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/regaip-kandili/post.html"
+        ],
+        "createdAt": "2026-12-10T07:50:38.831Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
