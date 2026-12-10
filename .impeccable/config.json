@@ -1644,6 +1644,24 @@
         ],
         "createdAt": "2026-12-10T07:52:27.570Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/regaip-kandili/foto-genclik.html"
+        ],
+        "createdAt": "2026-12-10T07:55:29.353Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/regaip-kandili/foto-ilce.html"
+        ],
+        "createdAt": "2026-12-10T07:55:29.369Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },

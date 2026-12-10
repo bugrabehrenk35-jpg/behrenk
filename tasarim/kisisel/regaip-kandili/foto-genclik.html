@@ -1,0 +1,55 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><style>
+@font-face{font-family:Ox;font-weight:700;src:url(oxygen-latin-ext-700-normal.woff2);unicode-range:U+0100-0130,U+0132-024F}
+@font-face{font-family:Ox;font-weight:700;src:url(oxygen-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:PF;src:url(../../fontlar-gecici/PlayfairDisplay-600.ttf)}
+@font-face{font-family:PFI;src:url(../../fontlar-gecici/PlayfairDisplay-500i.ttf)}
+@font-face{font-family:O3;src:url(../../fontlar-gecici/Oswald-300.ttf)}
+@font-face{font-family:O5;src:url(../../fontlar-gecici/Oswald-500.ttf)}
+@font-face{font-family:O7;src:url(../../fontlar-gecici/Oswald-700.ttf)}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#07091A;color:#F4EBDD}
+svg{position:absolute;inset:0}
+.t{position:absolute;left:72px;top:84px}
+.k{display:flex;align-items:center;gap:16px;font:500 24px/1 O5;letter-spacing:.38em;color:#E8C27A}
+.k i{width:54px;height:1.5px;background:#E8C27A;opacity:.7}
+h1{text-shadow:0 4px 24px rgba(0,0,0,.45);margin:26px 0 0;font:600 104px/1.16 PF;letter-spacing:.01em;color:#FBF1DE}
+.v{margin-top:8px;font:400 46px/1.2 PFI;color:#F1DDB8}
+.ln{width:300px;height:1.5px;margin:30px 0 24px;background:linear-gradient(90deg,#E8C27A,transparent)}
+.h{font:500 32px/1 O5;letter-spacing:.34em;color:#FFFFFF}
+.cm{position:absolute;left:0;right:0;top:1160px;text-align:center;font:300 20px/1 O3;letter-spacing:.42em;padding-left:.42em;color:rgba(244,235,221,.55)}
+.imza{position:absolute;left:0;right:0;bottom:30px;display:flex;justify-content:center;align-items:center;gap:28px}
+.imza img{height:70px}
+.ay{width:1.5px;height:76px;background:rgba(255,255,255,.35)}
+.imza div{display:flex;flex-direction:column;gap:10px}
+.imza b{font:700 30px/1 O7;letter-spacing:.12em}
+.imza span{font:500 15px/1 O5;letter-spacing:.16em;color:#D9CDBB}.imza .gl{height:96px}.imza .ay{height:100px}.imza .bi{align-items:center;gap:4px}.imza .bi img{height:86px}
+</style><body>
+<svg id="s" width="1080" height="1350" viewBox="0 0 1080 1350"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05071A"/><stop offset=".35" stop-color="#0F1538"/><stop offset=".55" stop-color="#232552"/><stop offset=".68" stop-color="#4B305E"/><stop offset=".76" stop-color="#874C6C"/><stop offset=".8" stop-color="#B86E66"/><stop offset="1" stop-color="#2A1A28"/></linearGradient>
+<radialGradient id="moonglow"><stop offset="0" stop-color="#FFF1CF" stop-opacity=".35"/><stop offset="1" stop-color="#FFF1CF" stop-opacity="0"/></radialGradient>
+<mask id="cres"><rect width="1080" height="1350" fill="#fff"/><circle cx="802" cy="132" r="40" fill="#000"/></mask>
+<linearGradient id="alt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07070D" stop-opacity="0"/><stop offset=".45" stop-color="#07070D" stop-opacity=".85"/><stop offset="1" stop-color="#07070D"/></linearGradient>
+<linearGradient id="sol" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#05071A" stop-opacity=".55"/><stop offset=".5" stop-color="#05071A" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1080" height="1350" fill="url(#sky)"/><g id="stars"></g>
+<circle cx="780" cy="150" r="130" fill="url(#moonglow)"/><circle cx="780" cy="150" r="46" fill="#FFF0CC" mask="url(#cres)"/>
+<image href="foto/cami-gece.png" x="0" y="0" width="1080" height="1350"/>
+<rect width="1080" height="1350" fill="url(#sol)"/>
+<rect x="0" y="1060" width="1080" height="290" fill="url(#alt)"/>
+</svg>
+<div class="t">
+<div class="k"><i></i>MÜBAREK GECE</div>
+<h1>REGAİP<br>KANDİLİ</h1>
+<div class="v">ve Üç Aylar</div>
+<div class="ln"></div>
+<div class="h">HAYIRLI OLSUN</div>
+</div>
+<div class="cm">DİDİM MERKEZ CAMİİ</div>
+<div class="imza"><img class="gl" src="genclik-logo.png"><span class="ay"></span><div class="bi"><img src="imza.png"><span>DİDİM GENÇLİK KOLLARI BAŞKANI</span></div></div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+function el(p,t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+let seed=7;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const st=document.getElementById('stars');
+for(let i=0;i<170;i++){const y=r()*760,x=r()*1080;const big=r()<.1;el(st,'circle',{cx:x,cy:y,r:big?1.9:.6+r()*.9,fill:'#fff',opacity:(big?.9:.25+r()*.5)*(1-y/1000)})}
+</script>
+</body></html>
