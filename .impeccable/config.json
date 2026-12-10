@@ -1716,6 +1716,24 @@
         ],
         "createdAt": "2026-12-10T11:46:55.304Z",
         "reason": "Parti kurumsal fontları (Oxygen, Oswald)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/regaip-kandili/foto-gokhan.html"
+        ],
+        "createdAt": "2026-12-10T14:23:46.174Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/regaip-kandili/story-gokhan.html"
+        ],
+        "createdAt": "2026-12-10T14:23:46.211Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
