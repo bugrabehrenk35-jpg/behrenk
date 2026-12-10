@@ -1,0 +1,134 @@
+<title>Pervin Konuşma Prompter</title>
+<meta name="claude:search" content="Telefon veya tablette açılan, siyah zemin üstünde büyük beyaz yazıyla kendiliğinden kayan bir okuma ekranı (teleprompter, prompter, okuma ekranı). Dokununca başlar ve durur. Hız, yazı boyutu ve ayna görüntüsü ayarlanabilir, ortada kırmızı bir okuma çizgisi vardır. İnsan Hakları Günü konuşma metnini içerir.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool, used live on set
+   IDEA a studio teleprompter: black glass, white text, red reading line
+   PICTURE the scrolling script itself, full screen
+   COLOUR black ground, warm white ink, party red #EC1E27 for line and emphasis
+   TYPE Oxygen 400/700 for the script, Oswald for the control labels
+   LAYOUT script fills the screen; a slim control bar at the bottom that fades while rolling */
+:root{color-scheme:dark;--bg:#000;--ink:#F5F1EA;--dim:#8F8A86;--red:#EC1E27;--bar:#141213;--edge:#2A2627}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);overflow:hidden}
+body{font:16px/1.5 Oxygen,system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+#ekran{position:absolute;inset:0;overflow-y:scroll;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#ekran::-webkit-scrollbar{display:none}
+#yazi{padding:46vh max(6vw,16px,env(safe-area-inset-right,0px)) 70vh max(6vw,16px,env(safe-area-inset-left,0px));max-width:1100px;margin:0 auto;font-size:var(--fs,56px);line-height:1.38;transform-origin:center}
+body.ayna #yazi{transform:scaleX(-1)}
+body.dikey #yazi{transform:scaleY(-1)}
+body.ayna.dikey #yazi{transform:scale(-1,-1)}
+#yazi p{margin:0 0 1.1em}
+#yazi b{font-weight:700}
+#yazi r{font-weight:700;color:#FF4A51}
+#yazi .bol{display:block;font:500 .32em/1 Oswald,sans-serif;letter-spacing:.2em;color:var(--dim);margin:0 0 .5em}
+#yazi .son{font:500 .4em/1 Oswald,sans-serif;letter-spacing:.3em;color:var(--dim);text-align:center;padding-top:1em}
+.cizgi{position:fixed;left:0;right:0;top:var(--cy,38%);height:0;pointer-events:none;z-index:2}
+.cizgi::before{content:"";position:absolute;left:0;width:22px;top:-12px;border:12px solid transparent;border-left:18px solid var(--red);border-right:0}
+.cizgi::after{content:"";position:absolute;right:0;top:-12px;border:12px solid transparent;border-right:18px solid var(--red);border-left:0}
+.cizgi i{position:absolute;left:24px;right:24px;border-top:2px solid color-mix(in srgb,var(--red) 55%,transparent)}
+.ust,.alt{position:fixed;left:0;right:0;pointer-events:none;z-index:1}
+.ust{top:0;height:18%;background:linear-gradient(#000,transparent)}
+.alt{bottom:0;height:26%;background:linear-gradient(transparent,#000)}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:3;background:var(--bar);border-top:1px solid var(--edge);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;transition:opacity .4s,transform .4s}
+body.akiyor.gizle #bar{opacity:0;transform:translateY(100%)}
+button{font:500 15px/1 Oswald,sans-serif;letter-spacing:.06em;color:var(--ink);background:#221F20;border:1px solid var(--edge);border-radius:10px;min-height:46px;padding:0 16px;cursor:pointer}
+button:hover{border-color:#4A4446}
+button:active{transform:translateY(1px)}
+button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+button.ana{background:var(--red);border-color:var(--red);color:#fff;min-width:112px;font-size:17px}
+button[aria-pressed=true]{background:#3A1416;border-color:var(--red)}
+.ayar{display:flex;align-items:center;gap:10px;font:500 13px/1 Oswald,sans-serif;letter-spacing:.08em;color:var(--dim)}
+.ayar output{min-width:2.6em;color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:130px;height:28px;background:transparent}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:#3A3536;border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:#3A3536;border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:var(--ink);border:3px solid var(--red)}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--ink);border:3px solid var(--red)}
+.bos{flex:1}
+.ilerleme{position:fixed;left:0;top:0;height:3px;background:var(--red);z-index:3;width:0}
+#sayac{position:fixed;inset:0;display:grid;place-items:center;z-index:4;font:700 30vmin/1 Oxygen,sans-serif;color:var(--red);pointer-events:none}
+.ipucu{font:500 12px/1.3 Oswald,sans-serif;letter-spacing:.06em;color:var(--dim)}
+@media(max-width:640px){#bar{gap:8px 12px}input[type=range]{width:96px}.ipucu{display:none}button{padding:0 12px}}
+@media(prefers-reduced-motion:reduce){#bar{transition:none}}
+</style>
+
+<div class="ilerleme" id="ilerleme"></div>
+<div id="ekran" aria-label="Konuşma metni">
+<div id="yazi">
+<p><span class="bol">GİRİŞ</span>Merhabalar, ben <b>Avukat Pervin Destici.</b></p>
+<p>Bugün <r>10 Aralık,</r> Dünya İnsan Hakları Günü.</p>
+<p><span class="bol">1</span>İnsan hakları kimsenin bize lütfu değildir. Doğuştan sahip olduğumuz haklardır ve devletin ilk görevi bu hakları korumaktır.</p>
+<p><span class="bol">2</span>Anayasa'nın <r>19. ve 38. maddeleri,</r> Avrupa İnsan Hakları Sözleşmesi'nin <r>5. ve 6. maddeleri</r> ve Ceza Muhakemesi Kanunu hükümleri uyarınca, tutukluluk bir <b>istisnadır</b> ve cezaya dönüşmemelidir.</p>
+<p><span class="bol">3</span>Maalesef ülkemizde tutuklamanın istisna olmaktan çıktığını, uygulamada eşit ve tutarlı işletilmediğini sıkça görüyoruz.</p>
+<p><span class="bol">4</span>Adil yargılanma hakkı kişiye, partiye ya da görüşe göre değişmez. Bugün tutuklu bulunan siyasetçi arkadaşlarımız da bu hakka sahiptir.</p>
+<p><span class="bol">5</span><b>Yeni Parti</b> olarak bağımsız yargıdan, ifade özgürlüğünden ve hukukun üstünlüğünden yana duruyoruz. Bu bizim için bir gün değil, her günün meselesi.</p>
+<p><span class="bol">KAPANIŞ</span><r>Didim'den</r> sesleniyoruz: Hakkını bilen, hakkını arayan bir Türkiye için <b>mücadeleye devam.</b></p>
+<div class="son">■ SON</div>
+</div>
+</div>
+<div class="ust"></div><div class="alt"></div>
+<div class="cizgi"><i></i></div>
+<div id="sayac" hidden></div>
+
+<div id="bar">
+<button class="ana" id="oynat">▶ BAŞLAT</button>
+<button id="basa">⟲ BAŞA</button>
+<label class="ayar">HIZ <input type="range" id="hiz" min="10" max="160" step="2" value="48"><output id="hizO">48</output></label>
+<label class="ayar">YAZI <input type="range" id="boy" min="32" max="120" step="2" value="56"><output id="boyO">56</output></label>
+<button id="ayna" aria-pressed="false">⇋ AYNA</button>
+<button id="geri" aria-pressed="false">3 SN SAYAÇ</button>
+<span class="bos"></span>
+<span class="ipucu">Ekrana dokun: başlat / durdur · Kaydırarak yer değiştir</span>
+</div>
+
+<script>
+{
+const ekran=document.getElementById('ekran'),yazi=document.getElementById('yazi'),body=document.body;
+const oynat=document.getElementById('oynat'),hiz=document.getElementById('hiz'),boy=document.getElementById('boy');
+const hizO=document.getElementById('hizO'),boyO=document.getElementById('boyO'),aynaB=document.getElementById('ayna'),geriB=document.getElementById('geri');
+const sayac=document.getElementById('sayac'),ilerleme=document.getElementById('ilerleme');
+let akiyor=false,son=0,poz=0,gizleT=0,kilit=null,sayacAcik=true;
+const kayit={};
+try{Object.assign(kayit,JSON.parse(localStorage.getItem('prompter')||'{}'))}catch(e){}
+if(kayit.hiz)hiz.value=kayit.hiz;if(kayit.boy)boy.value=kayit.boy;else if(innerWidth<600)boy.value=42;
+if(kayit.ayna)body.classList.add('ayna');if(kayit.sayac===false)sayacAcik=false;
+function sakla(){try{localStorage.setItem('prompter',JSON.stringify({hiz:+hiz.value,boy:+boy.value,ayna:body.classList.contains('ayna'),sayac:sayacAcik}))}catch(e){}}
+function goster(){hizO.textContent=hiz.value;boyO.textContent=boy.value;yazi.style.setProperty('--fs',boy.value+'px');aynaB.setAttribute('aria-pressed',body.classList.contains('ayna'));geriB.setAttribute('aria-pressed',sayacAcik)}
+goster();
+function kare(t){if(!akiyor)return;const dt=Math.min(.1,(t-son)/1000);son=t;
+ const ekBoy=+boy.value/56;poz+=(+hiz.value)*ekBoy*dt;ekran.scrollTop=poz;
+ if(ekran.scrollTop+ekran.clientHeight>=ekran.scrollHeight-2){durdur();return}
+ requestAnimationFrame(kare)}
+function ilerle(){const m=ekran.scrollHeight-ekran.clientHeight;ilerleme.style.width=(m>0?ekran.scrollTop/m*100:0)+'%'}
+ekran.addEventListener('scroll',()=>{if(!akiyor)poz=ekran.scrollTop;ilerle()},{passive:true});
+async function uyanik(){try{kilit=await navigator.wakeLock?.request('screen')}catch(e){}}
+function basla(){akiyor=true;body.classList.add('akiyor');oynat.textContent='❚❚ DURDUR';poz=ekran.scrollTop;son=performance.now();uyanik();zamanla();requestAnimationFrame(kare)}
+function durdur(){akiyor=false;body.classList.remove('akiyor','gizle');oynat.textContent='▶ BAŞLAT';try{kilit?.release()}catch(e){}kilit=null}
+let sayiyor=false;
+function geriSay(){if(sayiyor)return;if(!sayacAcik){basla();return}sayiyor=true;let n=3;sayac.hidden=false;sayac.textContent=n;
+ const t=setInterval(()=>{n--;if(n>0){sayac.textContent=n}else{clearInterval(t);sayac.hidden=true;sayiyor=false;basla()}},800)}
+function degistir(){if(sayiyor)return;akiyor?durdur():geriSay()}
+function zamanla(){clearTimeout(gizleT);body.classList.remove('gizle');if(akiyor)gizleT=setTimeout(()=>body.classList.add('gizle'),2200)}
+oynat.addEventListener('click',degistir);
+document.getElementById('basa').addEventListener('click',()=>{durdur();poz=0;ekran.scrollTop=0});
+hiz.addEventListener('input',()=>{goster();sakla()});boy.addEventListener('input',()=>{const oran=ekran.scrollTop/Math.max(1,ekran.scrollHeight);goster();ekran.scrollTop=oran*ekran.scrollHeight;poz=ekran.scrollTop;sakla()});
+aynaB.addEventListener('click',()=>{body.classList.toggle('ayna');goster();sakla()});
+geriB.addEventListener('click',()=>{sayacAcik=!sayacAcik;goster();sakla()});
+let dokunY=0,kaydi=false;
+ekran.addEventListener('pointerdown',e=>{dokunY=e.clientY;kaydi=false});
+ekran.addEventListener('pointermove',e=>{if(Math.abs(e.clientY-dokunY)>8)kaydi=true});
+ekran.addEventListener('pointerup',()=>{if(!kaydi)degistir();zamanla()});
+document.addEventListener('mousemove',zamanla);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'&&e.key!==' ')return;
+ if(e.key===' '){e.preventDefault();degistir()}
+ else if(e.key==='ArrowUp'){hiz.value=+hiz.value+6;goster();sakla()}
+ else if(e.key==='ArrowDown'){hiz.value=+hiz.value-6;goster();sakla()}
+ else if(e.key==='+'||e.key==='='){boy.value=+boy.value+4;goster();sakla()}
+ else if(e.key==='-'){boy.value=+boy.value-4;goster();sakla()}
+ else if(e.key==='Home'){durdur();poz=0;ekran.scrollTop=0}
+ zamanla()});
+}
+</script>

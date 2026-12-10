@@ -1698,6 +1698,24 @@
         ],
         "createdAt": "2026-12-10T11:09:01.055Z",
         "reason": "Parti kurumsal fontları (Oxygen, Oswald)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "oxygen",
+        "files": [
+          "tasarim/kisisel/pervin-insan-haklari/prompter.html"
+        ],
+        "createdAt": "2026-12-10T11:46:55.288Z",
+        "reason": "Parti kurumsal fontları (Oxygen, Oswald)"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "oswald",
+        "files": [
+          "tasarim/kisisel/pervin-insan-haklari/prompter.html"
+        ],
+        "createdAt": "2026-12-10T11:46:55.304Z",
+        "reason": "Parti kurumsal fontları (Oxygen, Oswald)"
       }
     ]
   },
