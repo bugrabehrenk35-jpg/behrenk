@@ -1,0 +1,47 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(../../fontlar-gecici/Anton-latin-ext.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:AN;src:url(../../fontlar-gecici/Anton-latin.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:PFI;src:url(../../fontlar-gecici/PlayfairDisplay-500i.ttf)}
+@font-face{font-family:YT;src:url(../../fontlar-gecici/Yellowtail.ttf)}
+@font-face{font-family:O7;src:url(../../fontlar-gecici/Oswald-700.ttf)}
+@font-face{font-family:O5;src:url(../../fontlar-gecici/Oswald-500.ttf)}
+:root{--r:#EC1E27;--g:#393536}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;color:var(--g);background:radial-gradient(90% 70% at 50% 30%,#FBF9F5,#EEE9E1)}
+.k{position:absolute;left:0;right:0;top:0;text-align:center;padding-top:96px}
+.tag{display:inline-block;background:var(--r);color:#fff;font:500 30px/1 O5;letter-spacing:.32em;padding:12px 18px 12px 28px}
+h1{margin:14px 0 0;font:400 140px/1.2 AN;letter-spacing:.005em;color:var(--g)}
+h1 span{color:var(--r)}
+.dn{margin-top:38px;font:500 38px/1 O5;letter-spacing:.5em;padding-left:.5em;color:var(--g)}
+q{display:block;margin:54px auto 0;width:860px;font:46px/1.4 PFI;color:var(--g);quotes:"“" "”"}
+.kay{margin-top:20px;font:500 20px/1 O5;letter-spacing:.2em;color:#8A8486}
+svg{position:absolute;left:0;top:915px}
+.imza{position:absolute;left:0;right:0;bottom:46px;display:flex;justify-content:center;align-items:center;gap:30px}
+.lg{display:flex;flex-direction:column;align-items:center}.lg img{height:78px}.lg span{margin-top:10px;font:21px/1 O7;letter-spacing:.32em;padding-left:.32em;color:var(--g)}
+.ay{width:1.5px;height:92px;background:rgba(57,53,54,.35)}
+.ad{display:flex;flex-direction:column;align-items:center}
+.ad .g1{font:50px/.9 YT;color:var(--r)}.ad .u{font:44px/1 O7;letter-spacing:.06em;margin-top:4px}.ad .t{font:15px/1 O5;letter-spacing:.14em;color:#7A7476;margin-top:8px}
+</style><body>
+<div class="k">
+<div class="tag">10 ARALIK</div>
+<div class="dn">DÜNYA</div><h1>İNSAN HAKLARI<br><span>GÜNÜ</span></h1>
+<q>Bütün insanlar özgür, onur ve haklar bakımından eşit doğarlar.</q>
+<div class="kay">İNSAN HAKLARI EVRENSEL BEYANNAMESİ · MADDE 1</div>
+</div>
+<svg id="s" width="1080" height="200" viewBox="0 0 1080 200"></svg>
+<div class="imza"><div class="lg"><img src="logo.png"><span>DİDİM</span></div><span class="ay"></span><div class="ad"><span class="g1">Gökhan</span><span class="u">UZMAN</span><span class="t">YENİ PARTİ DİDİM İLÇE BAŞKANI</span></div></div>
+<script>
+const NS='http://www.w3.org/2000/svg',s=document.getElementById('s');
+function el(t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);s.appendChild(e);return e}
+const skin=['#5C3A21','#F1C27D','#8D5524','#FFDBAC','#C68642','#E0AC69','#6B4226','#F6CFA3','#A86B3C'];
+const body=['#393536','#EC1E27','#9A9496','#C8BFB4','#393536','#EC1E27','#9A9496','#393536','#C8BFB4'];
+const n=9,step=1080/n,y0=40;
+const hands=[];for(let i=0;i<=n;i++)hands.push([i*step,y0+6]);
+for(let i=0;i<n;i++){const cx=step/2+i*step,c=body[i];
+ // arms up to shared hands
+ [[cx-20,hands[i]],[cx+20,hands[i+1]]].forEach(([sx,[hx,hy]])=>el('path',{d:`M${sx} ${y0+78} Q${(sx+hx)/2+(sx<cx?-6:6)} ${y0+40} ${hx} ${hy+8}`,stroke:skin[i],'stroke-width':15,'stroke-linecap':'round',fill:'none'}));
+ el('path',{d:`M${cx-30} ${y0+80} Q${cx-30} ${y0+66} ${cx-16} ${y0+66} H${cx+16} Q${cx+30} ${y0+66} ${cx+30} ${y0+80} L${cx+24} ${y0+150} H${cx-24} Z`,fill:c});
+ el('rect',{x:cx-22,y:y0+146,width:18,height:20,rx:6,fill:c});el('rect',{x:cx+4,y:y0+146,width:18,height:20,rx:6,fill:c});
+ el('circle',{cx,cy:y0+38,r:22,fill:skin[i]});
+}
+hands.forEach(([x,y],i)=>{if(i>0&&i<n)el('circle',{cx:x,cy:y+6,r:10,fill:skin[i-1]})});
+</script></body></html>
