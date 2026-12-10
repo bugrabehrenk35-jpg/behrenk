@@ -1,0 +1,127 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><style>
+@font-face{font-family:Ox;font-weight:700;src:url(oxygen-latin-ext-700-normal.woff2);unicode-range:U+0100-0130,U+0132-024F}
+@font-face{font-family:Ox;font-weight:700;src:url(oxygen-latin-700-normal.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:PF;src:url(../../fontlar-gecici/PlayfairDisplay-600.ttf)}
+@font-face{font-family:PFI;src:url(../../fontlar-gecici/PlayfairDisplay-500i.ttf)}
+@font-face{font-family:O3;src:url(../../fontlar-gecici/Oswald-300.ttf)}
+@font-face{font-family:O5;src:url(../../fontlar-gecici/Oswald-500.ttf)}
+@font-face{font-family:O7;src:url(../../fontlar-gecici/Oswald-700.ttf)}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#07091A;color:#F4EBDD}
+svg{position:absolute;inset:0}
+.t{position:absolute;left:96px;top:100px}
+.k{display:flex;align-items:center;gap:16px;font:500 24px/1 O5;letter-spacing:.38em;color:#E8C27A}
+.k i{width:54px;height:1.5px;background:#E8C27A;opacity:.7}
+h1{margin:26px 0 0;font:600 126px/1.14 PF;letter-spacing:.01em;color:#FBF1DE}
+.v{margin-top:10px;font:400 52px/1.2 PFI;color:#F1DDB8}
+.ln{width:300px;height:1.5px;margin:30px 0 24px;background:linear-gradient(90deg,#E8C27A,transparent)}
+.h{font:500 38px/1 O5;letter-spacing:.34em;color:#FFFFFF}
+.cm{position:absolute;left:0;right:0;top:1136px;text-align:center;font:300 20px/1 O3;letter-spacing:.42em;padding-left:.42em;color:rgba(244,235,221,.55)}
+.imza{position:absolute;left:0;right:0;bottom:36px;display:flex;justify-content:center;align-items:center;gap:28px}
+.imza img{height:70px}
+.ay{width:1.5px;height:76px;background:rgba(255,255,255,.35)}
+.imza div{display:flex;flex-direction:column;gap:10px}
+.imza b{font:700 30px/1 O7;letter-spacing:.12em}
+.imza span{font:500 15px/1 O5;letter-spacing:.16em;color:#D9CDBB}.imza .gl{height:96px}.imza .ay{height:100px}.imza .bi{align-items:center;gap:4px}.imza .bi img{height:86px}
+</style><body>
+<svg id="s" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#05071A"/><stop offset=".38" stop-color="#0F1538"/><stop offset=".62" stop-color="#232552"/><stop offset=".76" stop-color="#4B305E"/><stop offset=".83" stop-color="#874C6C"/><stop offset=".86" stop-color="#B86E66"/><stop offset=".9" stop-color="#1A1426"/><stop offset="1" stop-color="#07070D"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9F8F7C"/><stop offset="1" stop-color="#F0DDBB"/></linearGradient>
+<linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8E8072"/><stop offset="1" stop-color="#D9C6A7"/></linearGradient>
+<linearGradient id="dome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5E5A63"/><stop offset=".45" stop-color="#B7AEA6"/><stop offset="1" stop-color="#4E4A55"/></linearGradient>
+<linearGradient id="min" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7E7266"/><stop offset=".5" stop-color="#F3E4C8"/><stop offset="1" stop-color="#8A7D70"/></linearGradient>
+<linearGradient id="cone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A4650"/><stop offset=".5" stop-color="#9C949A"/><stop offset="1" stop-color="#3C3944"/></linearGradient>
+<radialGradient id="win"><stop offset="0" stop-color="#FFE3A3"/><stop offset="1" stop-color="#E8892E"/></radialGradient>
+<radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFB86B" stop-opacity=".45"/><stop offset="1" stop-color="#FFB86B" stop-opacity="0"/></radialGradient>
+<radialGradient id="moonglow"><stop offset="0" stop-color="#FFF1CF" stop-opacity=".35"/><stop offset="1" stop-color="#FFF1CF" stop-opacity="0"/></radialGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="blur2"><feGaussianBlur stdDeviation="2.2"/></filter>
+<mask id="cres"><rect width="1080" height="1350" fill="#fff"/><circle cx="902" cy="152" r="44" fill="#000"/></mask>
+</defs>
+<rect width="1080" height="1350" fill="url(#sky)"/>
+<g id="stars"></g>
+<circle cx="880" cy="170" r="150" fill="url(#moonglow)"/>
+<circle cx="880" cy="170" r="50" fill="#FFF0CC" mask="url(#cres)"/>
+<ellipse cx="540" cy="1080" rx="620" ry="170" fill="url(#halo)"/>
+<g id="city"></g>
+<g id="cami"></g>
+<rect x="0" y="1110" width="1080" height="240" fill="#09080E"/>
+<ellipse cx="560" cy="1112" rx="420" ry="22" fill="#FFB86B" opacity=".18" filter="url(#blur)"/>
+<g id="trees"></g>
+</svg>
+<div class="t">
+<div class="k"><i></i>MÜBAREK GECE</div>
+<h1>REGAİP<br>KANDİLİ</h1>
+<div class="v">ve Üç Aylar</div>
+<div class="ln"></div>
+<div class="h">HAYIRLI OLSUN</div>
+</div>
+<div class="cm">DİDİM MERKEZ CAMİİ</div>
+<div class="imza"><img class="gl" src="genclik-logo.png"><span class="ay"></span><div class="bi"><img src="imza.png"><span>DİDİM GENÇLİK KOLLARI BAŞKANI</span></div></div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+function el(p,t,a){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+let seed=7;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const st=document.getElementById('stars');
+for(let i=0;i<170;i++){const y=r()*760,x=r()*1080;const big=r()<.1;el(st,'circle',{cx:x,cy:y,r:big?1.9:.6+r()*.9,fill:'#fff',opacity:(big?.9:.25+r()*.5)*(1-y/1000)})}
+// distant city
+const c=document.getElementById('city');let x=0;
+while(x<1080){const w=18+r()*46,h=14+r()*50;el(c,'rect',{x,y:1110-h,width:w,height:h,fill:'#191630'});
+ for(let k=0;k<3;k++)if(r()<.6)el(c,'rect',{x:x+3+r()*(w-8),y:1110-h+4+r()*(h-10),width:3,height:3,fill:'#FFC778',opacity:.5+r()*.4});x+=w+r()*6}
+const g=document.getElementById('cami');
+const G=1110, glow=el(g,'g',{filter:'url(#blur)',opacity:.85}), W=[];
+function win(x,y,w,h,arch=true,frame=true){
+ const d=arch?`M${x} ${y+h}V${y+w/2}A${w/2} ${w/2} 0 0 1 ${x+w} ${y+w/2}V${y+h}Z`:`M${x} ${y}h${w}v${h}h${-w}Z`;
+ W.push([d,frame,x,y,w,h])}
+function block(x,y,w,h,fill){el(g,'rect',{x,y,width:w,height:h,fill});el(g,'rect',{x:x-6,y:y-8,width:w+12,height:8,fill:'#C9B79C'});el(g,'rect',{x:x-6,y:y,width:w+12,height:3,fill:'#9E4A3C'})}
+function rail(x1,x2,y){el(g,'rect',{x:x1,y:y-20,width:x2-x1,height:4,fill:'#E4D2B4'});for(let i=x1+4;i<x2-2;i+=9)el(g,'rect',{x:i,y:y-17,width:3,height:12,fill:'#D6C3A3'})}
+function smallDome(cx,y,rr){el(g,'path',{d:`M${cx-rr} ${y}A${rr} ${rr*1.05} 0 0 1 ${cx+rr} ${y}Z`,fill:'url(#dome)'});el(g,'line',{x1:cx,y1:y-rr,x2:cx,y2:y-rr-9,stroke:'#C9B79C','stroke-width':2})}
+// left minaret (behind)
+el(g,'rect',{x:331,y:712,width:22,height:150,fill:'url(#min)'});
+el(g,'path',{d:'M325 760h34l-4 12h-26z',fill:'#D9C7A8'});el(g,'rect',{x:323,y:752,width:38,height:8,fill:'#EADBC0'});
+el(g,'path',{d:'M331 712L342 650L353 712Z',fill:'url(#cone)'});el(g,'line',{x1:342,y1:650,x2:342,y2:632,stroke:'#D8C59E','stroke-width':2.5});el(g,'circle',{cx:342,cy:640,r:3,fill:'#D8C59E'});
+// dome + drum
+el(g,'rect',{x:418,y:742,width:244,height:40,fill:'url(#wall2)'});
+for(let i=0;i<9;i++)win(430+i*26,750,12,24);
+el(g,'path',{d:'M404 746 C404 650 676 650 676 746Z',fill:'url(#dome)'});
+for(let i=1;i<8;i++){const xx=404+i*34;el(g,'path',{d:`M${xx} 746 Q${(xx+540)/2} 690 540 668`,stroke:'rgba(255,255,255,.08)','stroke-width':1.5,fill:'none'})}
+el(g,'rect',{x:398,y:740,width:284,height:7,fill:'#C9B79C'});
+el(g,'line',{x1:540,y1:676,x2:540,y2:636,stroke:'#D8C59E','stroke-width':3});el(g,'circle',{cx:540,cy:656,r:5,fill:'#D8C59E'});
+// tier 3
+block(366,786,348,58,'url(#wall2)');rail(366,714,786);
+for(let i=0;i<6;i++)win(396+i*50,800,22,34);
+smallDome(374,770,16);smallDome(706,770,16);
+// tier 2
+block(290,846,500,58,'url(#wall)');rail(290,790,846);
+for(let i=0;i<12;i++)win(306+i*40,860,18,34);
+smallDome(300,828,15);smallDome(780,828,15);
+// main block
+block(196,906,690,204,'url(#wall)');rail(196,886,906);
+// pilasters
+[196,402,672,868].forEach(px=>{el(g,'rect',{x:px,y:906,width:18,height:204,fill:'#E9D8BA'});});
+[[230,368],[436,644],[706,846]].forEach(([a,b])=>{const n=Math.round((b-a)/46);const w=(b-a)/n;
+ for(let i=0;i<n;i++){win(a+i*w+5,926,w-10,64,true,false);}
+ el(g,'rect',{x:a,y:992,width:b-a,height:6,fill:'#E4D2B4'});
+ for(let i=0;i<n;i++){win(a+i*w+8,1030,w-16,56,false,true)}});
+// lattice panels
+[372,650,850].forEach(px=>{el(g,'rect',{x:px,y:926,width:20,height:66,fill:'#C8B596'});for(let j=0;j<6;j++)el(g,'rect',{x:px+4,y:930+j*10,width:12,height:6,fill:'#9E4A3C',opacity:.55})});
+// door
+win(520,1030,40,80,true,true);
+// right minaret
+el(g,'rect',{x:884,y:930,width:46,height:180,fill:'url(#min)'});
+el(g,'rect',{x:893,y:470,width:28,height:470,fill:'url(#min)'});
+[[800,1],[690,1],[580,1]].forEach(([y])=>{el(g,'path',{d:`M${893} ${y+18}L${880} ${y+4}h${54}l-13 14z`,fill:'#CDBB9C'});el(g,'rect',{x:878,y:y-6,width:58,height:10,fill:'#EFE1C6'});for(let i=881;i<934;i+=6)el(g,'rect',{x:i,y:y-16,width:2,height:10,fill:'#E4D2B4'});el(g,'rect',{x:878,y:y-18,width:58,height:3,fill:'#E4D2B4'})});
+el(g,'path',{d:'M893 470L907 352L921 470Z',fill:'url(#cone)'});el(g,'rect',{x:890,y:466,width:34,height:6,fill:'#E4D2B4'});
+el(g,'line',{x1:907,y1:352,x2:907,y2:322,stroke:'#D8C59E','stroke-width':3});el(g,'circle',{cx:907,cy:336,r:4,fill:'#D8C59E'});
+// windows draw
+W.forEach(([d,frame,x,y,w,h])=>{el(glow,'path',{d,fill:'#FFB45A'});if(frame)el(g,'path',{d,fill:'none',stroke:'#9E4A3C','stroke-width':6});el(g,'path',{d,fill:'url(#win)'});});
+g.appendChild(glow);
+// floodlight from below
+el(g,'rect',{x:196,y:1050,width:690,height:60,fill:'#FFCB80',opacity:.12,filter:'url(#blur)'});
+// trees
+const tr=document.getElementById('trees');
+function tree(cx,h,w){el(tr,'path',{d:`M${cx} ${1112-h}C${cx+w*.55} ${1112-h*.7} ${cx+w*.5} ${1112-h*.2} ${cx+w*.3} 1112H${cx-w*.3}C${cx-w*.5} ${1112-h*.2} ${cx-w*.55} ${1112-h*.7} ${cx} ${1112-h}Z`,fill:'#0A0D12'})}
+tree(70,250,54);tree(128,320,62);tree(172,210,48);tree(968,300,58);tree(1024,230,52);
+</script>
+</body></html>
