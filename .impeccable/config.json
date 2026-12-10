@@ -1680,6 +1680,15 @@
         ],
         "createdAt": "2026-12-10T09:35:35.233Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/insan-haklari-gokhan/post-foto.html"
+        ],
+        "createdAt": "2026-12-10T09:38:58.540Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
