@@ -1743,6 +1743,15 @@
         ],
         "createdAt": "2026-12-10T14:24:27.605Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/erdal-eren/post.html"
+        ],
+        "createdAt": "2026-12-13T06:47:33.502Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
