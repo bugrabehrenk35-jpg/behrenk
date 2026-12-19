@@ -1770,6 +1770,15 @@
         ],
         "createdAt": "2026-12-19T08:10:42.002Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/maras-bugra/post.html"
+        ],
+        "createdAt": "2026-12-19T08:24:55.771Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
