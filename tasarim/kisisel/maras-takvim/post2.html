@@ -1,0 +1,36 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><style>
+@font-face{font-family:AR9;src:url(../../fontlar-gecici/X-Archivo900-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-024F}
+@font-face{font-family:AR9;src:url(../../fontlar-gecici/X-Archivo900-latin.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:AN;src:url(../../fontlar-gecici/ArchivoNarrow-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-024F}
+@font-face{font-family:AN;src:url(../../fontlar-gecici/ArchivoNarrow-latin.woff2);unicode-range:U+0000-00FF,U+0131,U+2000-206F}
+@font-face{font-family:IN;src:url(../../fontlar-gecici/Inter-400.ttf)}
+@font-face{font-family:I5;src:url(../../fontlar-gecici/Inter-500.ttf)}
+@font-face{font-family:O5;src:url(../../fontlar-gecici/Oswald-500.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:var(--H,1350px);overflow:hidden}
+body{position:relative;background:#EC1E27 url(kirmizi.jpg) 50% 0/cover}
+.yaprak{position:absolute;left:110px;top:var(--y,70px);width:860px;transform:rotate(-1.6deg);transform-origin:50% 0}
+.yaprak:before{content:"";position:absolute;inset:18px 10px -10px;background:rgba(60,4,8,.55);filter:blur(24px);transform:translate(10px,18px)}
+.kagit{position:relative;background:#F4F1EC;padding:44px 40px 38px;color:#1F1C1D}
+.kocan{position:absolute;left:0;right:0;top:-22px;height:24px;background:#F4F1EC;
+ clip-path:polygon(0 100%,0 55%,2% 20%,4.5% 70%,7% 10%,9% 60%,12% 30%,14% 85%,17% 15%,19% 55%,22% 0,24% 65%,27% 35%,29% 80%,32% 10%,34% 50%,37% 25%,39% 75%,42% 5%,44% 60%,47% 30%,49% 90%,52% 20%,54% 55%,57% 0,59% 70%,62% 35%,64% 80%,67% 15%,69% 50%,72% 30%,74% 85%,77% 10%,79% 60%,82% 25%,84% 75%,87% 5%,89% 55%,92% 30%,94% 80%,97% 15%,100% 50%,100% 100%)}
+.delik{position:absolute;left:30px;right:30px;top:6px;height:2px;background:radial-gradient(circle,rgba(31,28,29,.28) 1.2px,transparent 1.6px) 0 0/9px 2px repeat-x}
+.ust{display:flex;justify-content:space-between;align-items:baseline;font:600 30px/1 AN;letter-spacing:.22em;color:#393536}
+.sat{display:flex;justify-content:space-between;align-items:flex-end}.sat b{font:600 54px/1 AN;letter-spacing:.16em;color:#1F1C1D;margin-bottom:6px}
+.gun{margin-top:2px;font:300px/.8 AR9;letter-spacing:-.045em;color:#EC1E27;margin-left:-14px}
+.foto{display:block;margin-top:26px;width:780px;height:500px;object-fit:cover}
+.soz{margin-top:26px;font:44px/1.1 AR9;letter-spacing:-.02em;color:#1F1C1D}
+.not{margin-top:12px;font:23px/1.4 IN;color:#5A5552}
+.imza{position:absolute;left:0;right:0;bottom:var(--ib,34px);display:flex;justify-content:center;align-items:center;gap:24px}
+.imza .lg{height:90px}.imza .ay{width:1.5px;height:108px;background:rgba(255,255,255,.6)}
+.imza .ad{display:flex;flex-direction:column;align-items:center}.imza .is{height:100px;filter:brightness(0) invert(1) drop-shadow(0 1px 3px rgba(80,0,0,.35))}.imza .un{margin-top:8px;font:500 16px/1 O5;letter-spacing:.16em;padding-left:.16em;color:#fff;white-space:nowrap}
+</style><body>
+<div class="yaprak"><div class="kagit"><div class="kocan"></div><div class="delik"></div>
+ <div class="ust"><span>ARALIK 1978</span><span>SALI</span></div>
+ <div class="sat"><div class="gun">19</div><b>MARAŞ</b></div>
+ <img class="foto" src="foto2.jpg" alt="">
+ <div class="soz">Takvimden koparamadığımız gün.</div>
+ <div class="not">Maraş Katliamı'nda hayatını kaybeden<br>tüm canlarımızı rahmetle anıyoruz.</div>
+</div></div>
+<div class="imza"><img class="lg" src="logo.png" alt=""><span class="ay"></span><div class="ad"><img class="is" src="imza.png" alt=""><span class="un">GENÇLİK KOLLARI BAŞKANI</span></div></div>
+</body></html>
