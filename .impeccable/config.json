@@ -1833,6 +1833,24 @@
         ],
         "createdAt": "2026-12-19T08:44:01.672Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/maras-yeni/post3.html"
+        ],
+        "createdAt": "2026-12-19T08:45:48.628Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/maras-yeni/story3.html"
+        ],
+        "createdAt": "2026-12-19T08:45:48.647Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
