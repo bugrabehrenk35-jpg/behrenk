@@ -1779,6 +1779,24 @@
         ],
         "createdAt": "2026-12-19T08:24:55.771Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/maras-takvim/post.html"
+        ],
+        "createdAt": "2026-12-19T08:39:14.232Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/maras-takvim/story.html"
+        ],
+        "createdAt": "2026-12-19T08:39:14.254Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
