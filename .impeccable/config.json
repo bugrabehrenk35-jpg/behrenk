@@ -1761,6 +1761,15 @@
         ],
         "createdAt": "2026-12-13T13:59:40.818Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/maras-gokhan/post.html"
+        ],
+        "createdAt": "2026-12-19T08:10:42.002Z",
+        "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
       }
     ]
   },
