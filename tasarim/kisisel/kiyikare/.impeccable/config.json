@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "logo.html"
+        ],
+        "createdAt": "2026-12-20T18:03:54.885Z",
+        "reason": "Kıyıkare marka fontları"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "post.html"
+        ],
+        "createdAt": "2026-12-20T18:03:54.894Z",
+        "reason": "Kıyıkare marka fontları"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "profil.html"
+        ],
+        "createdAt": "2026-12-20T18:03:54.903Z",
+        "reason": "Kıyıkare marka fontları"
+      }
+    ]
+  }
+}
