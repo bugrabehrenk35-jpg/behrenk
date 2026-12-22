@@ -1869,6 +1869,15 @@
         ],
         "createdAt": "2026-12-22T20:40:14.533Z",
         "reason": "Kara tahta el yazısı, anma postuna özel"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/imza-kit/imza.html"
+        ],
+        "createdAt": "2026-12-22T20:44:08.854Z",
+        "reason": "Kişisel imza fontları"
       }
     ]
   },
