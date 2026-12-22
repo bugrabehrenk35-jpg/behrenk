@@ -1851,6 +1851,24 @@
         ],
         "createdAt": "2026-12-19T08:45:48.647Z",
         "reason": "Parti kurumsal ve kampanya fontları, önceki postlarla aynı seçim"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/kubilay/post.html"
+        ],
+        "createdAt": "2026-12-22T20:40:14.516Z",
+        "reason": "Kara tahta el yazısı, anma postuna özel"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/kubilay/story.html"
+        ],
+        "createdAt": "2026-12-22T20:40:14.533Z",
+        "reason": "Kara tahta el yazısı, anma postuna özel"
       }
     ]
   },

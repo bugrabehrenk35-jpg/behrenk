@@ -1,0 +1,25 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Kubilay</title><style>
+@font-face{font-family:PW;src:url(../../fontlar-gecici/X-PlaywriteIT-latin.woff2)}
+@font-face{font-family:O5;src:url(../../fontlar-gecici/Oswald-500.ttf)}
+:root{--h:1350px;--bg:url(tahta-post.jpg);--d:44px;--f:148px;--fw:492px;--n:806px;--ns:128px;--imza:46px}
+*{box-sizing:border-box}body{margin:0;width:1080px;height:var(--h);position:relative;overflow:hidden;background:var(--bg) center/100% 100%;color:#F1EFE6}
+.t{font-family:PW,monospace;filter:url(#tebesir);position:absolute;left:0;right:0;text-align:center;white-space:nowrap}
+.tarih{top:var(--d);left:auto;right:72px;text-align:right;font-size:42px;line-height:1.5;-webkit-text-stroke:1px currentColor}
+.foto{position:absolute;top:var(--f);left:50%;width:var(--fw);margin-left:calc(var(--fw)/-2);background:#EFE9DA;padding:18px;box-shadow:0 3px 5px rgba(0,0,0,.4),0 22px 44px rgba(0,0,0,.42);transform:rotate(-1.4deg)}
+.foto img{display:block;width:100%}
+.ad{top:var(--n);font-size:var(--ns);line-height:1.35;-webkit-text-stroke:3px currentColor}
+.kim{top:calc(var(--n) + 200px);font-size:42px;line-height:1.5;-webkit-text-stroke:1.3px currentColor}
+.an{top:calc(var(--n) + 270px);font-size:39px;line-height:1.5;color:#E4E2D8;-webkit-text-stroke:1.1px currentColor}
+.imza{position:absolute;left:0;right:0;bottom:var(--imza);display:flex;justify-content:center;align-items:center;gap:26px}
+.imza .l{height:92px}.imza .ay{width:1.5px;height:88px;background:rgba(255,255,255,.4)}
+.imza .d{display:flex;flex-direction:column;align-items:center}.imza .d img{height:78px;filter:brightness(0) invert(1)}
+.imza .d span{margin-top:9px;font:16px/1 O5;letter-spacing:.14em}
+</style><body>
+<svg width="0" height="0" style="position:absolute"><filter id="tebesir" x="-3%" y="-10%" width="106%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".7 .45" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="k"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3.4 2.75" result="m"/><feComposite in="k" in2="m" operator="in" result="c"/><feGaussianBlur in="k" stdDeviation="5" result="b"/><feComponentTransfer in="b" result="toz"><feFuncA type="linear" slope=".2"/></feComponentTransfer><feMerge><feMergeNode in="toz"/><feMergeNode in="c"/></feMerge></filter></svg>
+<div class="t tarih">Menemen, 23 Aralık 1930</div>
+<div class="foto"><img src="kubilay.jpg" alt="Asteğmen Mustafa Fehmi Kubilay"></div>
+<div class="t ad">Kubilay</div>
+<div class="t kim">Öğretmen, asteğmen. 24 yaşında.</div>
+<div class="t an">Saygı ve rahmetle anıyorum.</div>
+<div class="imza"><img class="l" src="logo-beyaz.png"><span class="ay"></span><div class="d"><img src="imza.png"><span>GENÇLİK KOLLARI BAŞKANI</span></div></div>
+</body></html>
