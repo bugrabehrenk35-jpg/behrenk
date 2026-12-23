@@ -1896,6 +1896,42 @@
         ],
         "createdAt": "2026-12-23T08:36:01.053Z",
         "reason": "Anıt taşı yazısı, anma postuna özel"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/asgari-ucret/sahne.html"
+        ],
+        "createdAt": "2026-12-23T10:19:17.665Z",
+        "reason": "Kampanya yazı tipi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/asgari-ucret/post-1.html"
+        ],
+        "createdAt": "2026-12-23T10:19:17.695Z",
+        "reason": "Kampanya yazı tipi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/asgari-ucret/post-2.html"
+        ],
+        "createdAt": "2026-12-23T10:19:17.722Z",
+        "reason": "Kampanya yazı tipi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/asgari-ucret/post-3.html"
+        ],
+        "createdAt": "2026-12-23T10:19:17.747Z",
+        "reason": "Kampanya yazı tipi"
       }
     ]
   },

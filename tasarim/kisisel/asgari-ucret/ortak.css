@@ -1,0 +1,8 @@
+@font-face{font-family:BG;src:url(../../fontlar-gecici/X-BricolageGrotesque800-latin.woff2)}
+@font-face{font-family:BG;src:url(../../fontlar-gecici/X-BricolageGrotesque800-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-02AF}
+@font-face{font-family:JS;src:url(../../fontlar-gecici/X-Jost600-latin.woff2)}
+@font-face{font-family:JS;src:url(../../fontlar-gecici/X-Jost600-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-02AF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:var(--h);position:relative;overflow:hidden;font-family:BG;font-weight:800;background:#EC1E27;color:#fff;font-variant-numeric:tabular-nums}
+.a{position:absolute}.not{font-family:JS;font-weight:600}
+.kira{background:#393536;color:#fff}.acik{background:#F4F1EC;color:#393536}
