@@ -12,7 +12,7 @@
 <div class="a" style="left:80px;right:80px;top:560px;height:930px"><div class="a sut" style="left:0"><div class="v">36.521</div><div class="b" data-v="36521" style="background:#A19D9B"></div></div><div class="a sut" style="left:325px"><div class="v">39.508</div><div class="b" data-v="39508" style="background:#393536"></div></div><div class="a sut" style="left:650px;color:#EC1E27"><div class="v">50.500</div><div class="b" data-v="50500" style="background:#EC1E27"></div></div></div>
 <div class="a not e" style="left:80px;width:270px;top:1512px">Yeni<br>asgari ücret</div><div class="a not e" style="left:405px;width:270px;top:1512px">Açlık sınırı<br>4 kişilik aile</div><div class="a not e" style="left:730px;width:290px;top:1512px;color:#EC1E27">Yeni Parti’nin<br>teklifi</div>
 <div class="a l not" style="top:1640px;font-size:27px;color:#6b6562">Net, TL. Açlık sınırı: TÜRK-İŞ, Kasım 2026</div></div>
-<div class="s" id="s5" style="background:#EC1E27"><div class="a l" id="z1" style="top:440px;font-size:116px;line-height:1.2;white-space:nowrap">Günde 217<br>lirayla Didim’de<br>yaşanmaz.</div><div class="a l not" id="z2" style="top:960px;font-size:56px;line-height:1.3">Teklifimiz net 50.500 lira.</div><img class="a" id="z3" src="logo-beyaz.png" style="left:80px;top:1150px;height:220px"></div>
+<div class="s" id="s5" style="background:#EC1E27"><div class="a l" id="z1" style="top:440px;font-size:116px;line-height:1.2;white-space:nowrap">Günde 217<br>lirayla Didim’de<br>yaşanmaz.</div><div class="a l" id="z2" style="top:930px;white-space:nowrap;font-size:76px;line-height:1.2">Teklifimiz net<br><span style="font-size:196px;line-height:1.12">50.500</span><br>lira.</div><img class="a" id="z3" src="logo-beyaz.png" style="left:80px;top:1395px;height:220px"></div>
 <style>.v{font-size:78px;letter-spacing:0;line-height:1.25;text-align:left}.e{font-size:35px;line-height:1.2}</style>
 <script>
 const $=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),e=x=>1-Math.pow(1-cl(x),4),f=n=>Math.round(n).toLocaleString('tr-TR').replace(/,/g,'.');
@@ -33,7 +33,7 @@ function setT(t){
  g('s4',t>=15.7&&t<22.8);$('s4').style.transform=`translateY(${(1-e((t-15.7)/.55))*H}px)`;
  const B=[16.1,16.7,18.9];document.querySelectorAll('.b').forEach((b,i)=>{b.style.height=780*b.dataset.v/50500*e((t-B[i])/.8)+'px';b.parentNode.style.opacity=cl((t-B[i])/.2)});
  document.querySelectorAll('.e').forEach((b,i)=>b.style.opacity=cl((t-B[i])/.3));
- g('s5',t>=22.2);$('s5').style.transform=`translateY(${(1-e((t-22.2)/.55))*H}px)`;gir($('z1'),t,22.4);gir($('z2'),t,25.3);gir($('z3'),t,25.9);
+ g('s5',t>=22.2);$('s5').style.transform=`translateY(${(1-e((t-22.2)/.55))*H}px)`;gir($('z1'),t,22.4);gir($('z2'),t,25.3);gir($('z3'),t,27.2);
 }
 setT(0);
 </script></body></html>

@@ -3,7 +3,7 @@ import { createRequire } from 'module'; import path from 'path'; import fs from 
 const require=createRequire(import.meta.url);
 const { chromium }=require(path.join(process.execPath,'../../lib/node_modules/playwright'));
 const ad=process.argv[2],{T,dur}=JSON.parse(fs.readFileSync(`ses-${ad}.json`)),FPS=30,N=Math.round(dur*FPS);
-const S=[0,.4,4.9,8.2,11.9,15.9,18.9,22.4],R=[0,...T];
+const S=[0,.4,4.9,8.2,11.9,15.9,18.9,22.4,25.25],R=[0,...T];
 const w=t=>{let i=R.length-1;while(i>0&&t<R[i])i--;return i===R.length-1?S[i]+t-R[i]:S[i]+(t-R[i])/(R[i+1]-R[i])*(S[i+1]-S[i])};
 const b=await chromium.launch();const ps=await Promise.all([0,1,2].map(async()=>{const p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+path.resolve('sahne.html'));await p.evaluate(()=>document.fonts.ready);return p}));
 const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate',String(FPS),'-c:v','mjpeg','-i','-','-i',`ses-${ad}.wav`,'-vf','scale=in_range=pc:out_range=tv','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',`asgari-ucret-reels-${ad}.mp4`],{stdio:['pipe','inherit','inherit']});
