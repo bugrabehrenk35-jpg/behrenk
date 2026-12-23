@@ -1878,6 +1878,24 @@
         ],
         "createdAt": "2026-12-22T20:44:08.854Z",
         "reason": "Kişisel imza fontları"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/kubilay-gokhan/post.html"
+        ],
+        "createdAt": "2026-12-23T08:36:01.025Z",
+        "reason": "Anıt taşı yazısı, anma postuna özel"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/kubilay-gokhan/story.html"
+        ],
+        "createdAt": "2026-12-23T08:36:01.053Z",
+        "reason": "Anıt taşı yazısı, anma postuna özel"
       }
     ]
   },
