@@ -1,0 +1,6 @@
+@font-face{font-family:Ox;font-weight:700;src:url(../../fontlar-gecici/X-Oxygen700-latin.woff2)}
+@font-face{font-family:Ox;font-weight:700;src:url(../../fontlar-gecici/X-Oxygen700-latin-ext.woff2);unicode-range:U+0100-0130,U+0132-02AF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:var(--h);position:relative;overflow:hidden;font-family:Ox;font-weight:700;background:#EC1E27;color:#fff;font-variant-numeric:tabular-nums}
+.a{position:absolute}.not{font-family:Ox;font-weight:700}
+.kira{background:#393536;color:#fff}.acik{background:#fff;color:#393536}

@@ -1941,6 +1941,24 @@
         ],
         "createdAt": "2026-12-23T11:22:24.645Z",
         "reason": "Yeni Genclik video dili, Barlow Condensed"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/elektrik/kapak.html"
+        ],
+        "createdAt": "2026-12-23T18:05:45.929Z",
+        "reason": "Yeni Genclik kurumsal Oxygen"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/elektrik/sahne.html"
+        ],
+        "createdAt": "2026-12-23T18:05:45.951Z",
+        "reason": "Yeni Genclik kurumsal Oxygen"
       }
     ]
   },
