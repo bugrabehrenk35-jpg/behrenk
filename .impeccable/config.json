@@ -1932,6 +1932,15 @@
         ],
         "createdAt": "2026-12-23T10:19:17.747Z",
         "reason": "Kampanya yazı tipi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/asgari-ucret/genclik.html"
+        ],
+        "createdAt": "2026-12-23T11:22:24.645Z",
+        "reason": "Yeni Genclik video dili, Barlow Condensed"
       }
     ]
   },
