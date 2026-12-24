@@ -1959,6 +1959,24 @@
         ],
         "createdAt": "2026-12-23T18:05:45.951Z",
         "reason": "Yeni Genclik kurumsal Oxygen"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/taziye-muberra-ercetin/post.html"
+        ],
+        "createdAt": "2026-12-24T12:22:52.841Z",
+        "reason": "Gokhan Uzman taziye yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/taziye-muberra-ercetin/story.html"
+        ],
+        "createdAt": "2026-12-24T12:22:52.867Z",
+        "reason": "Gokhan Uzman taziye yazi tipleri"
       }
     ]
   },
