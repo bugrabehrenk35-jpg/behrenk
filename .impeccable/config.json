@@ -1986,6 +1986,15 @@
         ],
         "createdAt": "2026-12-24T12:26:56.183Z",
         "reason": "Taziye yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/taziye-muberra-ercetin/bugra/post.html"
+        ],
+        "createdAt": "2026-12-24T12:32:13.199Z",
+        "reason": "Taziye yazi tipleri"
       }
     ]
   },
