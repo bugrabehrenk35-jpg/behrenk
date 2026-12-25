@@ -2013,6 +2013,24 @@
         ],
         "createdAt": "2026-12-25T09:40:37.577Z",
         "reason": "Inonu anma yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-bugra/post.html"
+        ],
+        "createdAt": "2026-12-25T09:44:34.682Z",
+        "reason": "Inonu anma yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-bugra/story.html"
+        ],
+        "createdAt": "2026-12-25T09:44:34.701Z",
+        "reason": "Inonu anma yazi tipleri"
       }
     ]
   },
