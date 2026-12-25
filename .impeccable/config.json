@@ -2031,6 +2031,42 @@
         ],
         "createdAt": "2026-12-25T09:44:34.701Z",
         "reason": "Inonu anma yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-bugra/yazisiz-post.html"
+        ],
+        "createdAt": "2026-12-25T09:46:35.876Z",
+        "reason": "Kurumsal font Oxygen"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-bugra/yazisiz-story.html"
+        ],
+        "createdAt": "2026-12-25T09:46:35.895Z",
+        "reason": "Kurumsal font Oxygen"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-bugra/isimli-post.html"
+        ],
+        "createdAt": "2026-12-25T09:46:35.916Z",
+        "reason": "Kurumsal font Oxygen"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-bugra/isimli-story.html"
+        ],
+        "createdAt": "2026-12-25T09:46:35.935Z",
+        "reason": "Kurumsal font Oxygen"
       }
     ]
   },
