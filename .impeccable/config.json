@@ -1995,6 +1995,24 @@
         ],
         "createdAt": "2026-12-24T12:32:13.199Z",
         "reason": "Taziye yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-gokhan/post.html"
+        ],
+        "createdAt": "2026-12-25T09:40:37.558Z",
+        "reason": "Inonu anma yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/inonu-gokhan/story.html"
+        ],
+        "createdAt": "2026-12-25T09:40:37.577Z",
+        "reason": "Inonu anma yazi tipleri"
       }
     ]
   },
