@@ -2067,6 +2067,24 @@
         ],
         "createdAt": "2026-12-25T09:46:35.935Z",
         "reason": "Kurumsal font Oxygen"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/noel-bugra/post.html"
+        ],
+        "createdAt": "2026-12-26T12:47:33.796Z",
+        "reason": "Noel yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/noel-bugra/story.html"
+        ],
+        "createdAt": "2026-12-26T12:47:33.817Z",
+        "reason": "Noel yazi tipleri"
       }
     ]
   },
