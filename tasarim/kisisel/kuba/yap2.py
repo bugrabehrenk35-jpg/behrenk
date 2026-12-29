@@ -12,6 +12,6 @@ h1{{position:absolute;left:0;right:0;top:{hy}px;text-align:center;font:400 {fs}p
 .k{{position:absolute;right:22px;bottom:{ky}px;font:15px/1.35 Ox;color:#fff;opacity:.75;text-align:right}}</style><body>
 <img class="c" src="sehir.png" alt="Havana sahili"><div class="g"></div><img class="f" src="bayrak.png" alt="Dalgalanan Küba bayrağı"><div class="a">Küba halkının yanındayız.</div>
 <h1><span>BAĞIMSIZLIK</span><span style="font-size:{fs*.742:.0f}px;margin-top:{fs*.03:.0f}px">BOMBALANAMAZ</span></h1><div class="d"></div>
-<div class="i"><img src="../kubilay/logo-beyaz.png" style="height:{sw*.56:.0f}px" alt="Yeni Gençlik Didim"><i></i><img src="../imza-kit/imza-beyaz.png" style="width:{sw}px" alt="Buğra Behrenk"></div><div class="k">Fotoğraflar: Guillaume Baviere (CC BY 2.0)<br>RenaatPeeters (CC BY-SA 4.0)</div></body></html>''')
+<div class="i"><img src="../kubilay/logo-beyaz.png" style="height:{sw*.56:.0f}px" alt="Yeni Gençlik Didim"><i></i><img src="../imza-kit/imza-beyaz.png" style="width:{sw}px" alt="Buğra Behrenk"></div></body></html>''')
 page('post2.html',1350,44,140,208,518,710,185,1130,200,46,14,330)
 page('story2.html',1920,250,352,212,760,860,110,1500,262,130,40,560)
