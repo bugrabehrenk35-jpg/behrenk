@@ -10,6 +10,10 @@ im=C('1E0410')*(1-v)+C('7A1020')*v
 im+=np.exp(-(d/330)**2)[...,None]*C('C8242F')*.42+np.exp(-(d/620)**1.6)[...,None]*C('8E1524')*.35
 # sehir
 a=cv2.imread(K+'dji.jpg');m=cv2.imread(K+'hm.png',0)
+k,lb,q,_=cv2.connectedComponentsWithStats((m<128).astype('uint8'))   # delikleri kapat
+for i in range(1,k):
+    if q[i,1]>0:m[lb==i]=255
+m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((3,3),np.uint8))
 x0,x1=800,1840;a=a[400:,x0:x1];m=m[400:,x0:x1];s=W/a.shape[1];z=(W,int(a.shape[0]*s))
 g=cv2.cvtColor(a,cv2.COLOR_BGR2GRAY);g=cv2.createCLAHE(2.6,(6,6)).apply(g);g=cv2.resize(g,z,interpolation=cv2.INTER_LANCZOS4)
 g=cv2.addWeighted(g,1.6,cv2.GaussianBlur(g,(0,0),3),-.6,0);m=cv2.GaussianBlur(cv2.erode(cv2.resize(m,z,interpolation=cv2.INTER_CUBIC),np.ones((5,5),np.uint8)),(0,0),1.3)
