@@ -2085,6 +2085,24 @@
         ],
         "createdAt": "2026-12-26T12:47:33.817Z",
         "reason": "Noel yazi tipleri"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/kuba/post.html"
+        ],
+        "createdAt": "2026-12-29T07:59:09.821Z",
+        "reason": "Afis yazi tipi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/kuba/story.html"
+        ],
+        "createdAt": "2026-12-29T07:59:09.840Z",
+        "reason": "Afis yazi tipi"
       }
     ]
   },
