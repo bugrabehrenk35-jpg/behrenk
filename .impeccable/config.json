@@ -2103,6 +2103,15 @@
         ],
         "createdAt": "2026-12-29T07:59:09.840Z",
         "reason": "Afis yazi tipi"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          "tasarim/kisisel/kuba/story3.html"
+        ],
+        "createdAt": "2026-12-29T08:31:43.867Z",
+        "reason": "Afis yazi tipi"
       }
     ]
   },
